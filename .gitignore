@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+dist/
+build/
+node_modules/
+*.task
+.swiftpm/
+*.p12
+*.mobileprovision
